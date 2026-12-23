@@ -1,0 +1,33 @@
+{
+  "name": "ryze-meta-ads",
+  "displayName": "Meta Ads by Ryze AI",
+  "version": "1.0.0",
+  "description": "Audits Facebook and Instagram ads: finds wasted spend, worn-out creatives, the reason for a drop in results, audiences that may overlap, and whether an A/B test has a real winner. Works from your live Meta Ads account through Ryze AI or from Ads Manager exports. Can pause ads and change daily budgets, only after you approve each change.",
+  "author": {
+    "name": "Ryze AI",
+    "url": "https://www.get-ryze.ai"
+  },
+  "homepage": "https://www.get-ryze.ai/?utm_source=claude_directory&utm_medium=plugin&utm_campaign=ryze-meta-ads",
+  "repository": "https://github.com/Ryze-AI-Adgent/ryze-meta-ads",
+  "privacyPolicyUrl": "https://www.get-ryze.ai/privacy",
+  "termsOfServiceUrl": "https://www.get-ryze.ai/terms-of-use",
+  "supportUrl": "https://help.get-ryze.ai/",
+  "documentationUrl": "https://github.com/Ryze-AI-Adgent/ryze-meta-ads#readme",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "keywords": [
+    "meta-ads",
+    "facebook-ads",
+    "instagram-ads",
+    "creative-fatigue",
+    "ab-testing",
+    "ads-audit"
+  ],
+  "skills": "./skills",
+  "mcpServers": {
+    "ryze": {
+      "type": "http",
+      "url": "https://tools.get-ryze.ai/mcp"
+    }
+  }
+}
