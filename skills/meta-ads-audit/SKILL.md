@@ -1,6 +1,6 @@
 ---
 name: meta-ads-audit
-description: 'Reviews a Meta Ads account (Facebook and Instagram) and ranks the problems by the money they touch: tracking, wrong goals, spend without results, ad sets too small to learn, weak placements and room to grow. Use when asked "audit my Meta ads", "where do I waste money on Facebook ads", "which ad sets should I pause". For one sudden change in cost or results, use meta-ads-performance-drop.'
+description: 'Meta Ads audit (Facebook Ads and Instagram Ads) with Ryze AI: find wasted spend, tracking problems, wrong goals, weak placements and ad sets to pause, ranked by the money they touch. Use when asked "audit my Meta ads", "where do I waste money on Facebook ads", "which ad sets should I pause". For one sudden change in cost or results, use meta-ads-performance-drop.'
 ---
 
 # Meta Ads audit
