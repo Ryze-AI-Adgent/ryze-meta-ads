@@ -1,6 +1,6 @@
 ---
 name: meta-ads-performance-drop
-description: 'Meta Ads performance drop analysis with Ryze AI: find out why your CPA, cost per lead or cost per purchase went up, and whether CPM, CTR, conversion rate or budget mix moved. Tests whether the change is bigger than normal swing, finds the ad sets behind it, and shows what moved: price of impressions, click rate, conversion rate or budget mix. Use when asked "why did my Facebook ads get worse", "my cost per purchase went up", "leads dropped last week". For a general review, use meta-ads-audit.'
+description: 'Meta Ads performance drop analysis: find out why your CPA, cost per lead or cost per purchase went up, and whether CPM, CTR, conversion rate or budget mix moved. Tests whether the change is bigger than normal swing, finds the ad sets behind it, and shows what moved: price of impressions, click rate, conversion rate or budget mix. Use when asked "why did my Facebook ads get worse", "my cost per purchase went up", "leads dropped last week". For a general review, use meta-ads-audit.'
 ---
 
 # Meta Ads performance drop

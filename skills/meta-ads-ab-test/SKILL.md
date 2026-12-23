@@ -1,6 +1,6 @@
 ---
 name: meta-ads-ab-test
-description: 'Meta Ads A/B test results with Ryze AI: find out if a Facebook or Instagram split test has a real winner on cost per result, needs more data or was not a clean test. Also plans the size of the next test. Use when asked "did my A/B test win", "which ad is better", "how long should I run this Facebook test". For ads that got worse over time, use meta-ads-creative-fatigue.'
+description: 'Meta Ads A/B test results: find out if a Facebook or Instagram split test has a real winner on cost per result, needs more data or was not a clean test. Also plans the size of the next test. Use when asked "did my A/B test win", "which ad is better", "how long should I run this Facebook test". For ads that got worse over time, use meta-ads-creative-fatigue.'
 ---
 
 # Meta Ads A/B test

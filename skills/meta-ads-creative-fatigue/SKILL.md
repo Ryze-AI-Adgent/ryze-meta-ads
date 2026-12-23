@@ -1,6 +1,6 @@
 ---
 name: meta-ads-creative-fatigue
-description: 'Meta Ads creative fatigue check with Ryze AI: find Facebook and Instagram ads that are wearing out by click-through rate (CTR) and frequency, and see which ad creative to replace first. Compares each ad with its own first weeks on click rate and frequency, sorts ads into tired, watch and healthy, and gives the extra cost per week and a replacement order. Use when asked "which Meta ads are fatigued", "is my creative tired", "what should I replace first on Instagram". For a whole account review, use meta-ads-audit.'
+description: 'Meta Ads creative fatigue check: find Facebook and Instagram ads that are wearing out by click-through rate (CTR) and frequency, and see which ad creative to replace first. Compares each ad with its own first weeks on click rate and frequency, sorts ads into tired, watch and healthy, and gives the extra cost per week and a replacement order. Use when asked "which Meta ads are fatigued", "is my creative tired", "what should I replace first on Instagram". For a whole account review, use meta-ads-audit.'
 ---
 
 # Meta Ads creative fatigue

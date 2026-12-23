@@ -1,6 +1,6 @@
 ---
 name: meta-ads-audience-overlap
-description: 'Meta Ads audience overlap check with Ryze AI: find Facebook and Instagram ad sets that may reach the same people and compete with each other. Compares their audience settings, looks for missing buyer exclusions, and checks whether cost and frequency rose together. Returns likely pairs with evidence and options to merge, exclude or keep. Use when asked "do my ad sets overlap", "should I merge these audiences", "are my Facebook ad sets competing". For worn-out ads, use meta-ads-creative-fatigue.'
+description: 'Meta Ads audience overlap check: find Facebook and Instagram ad sets that may reach the same people and compete with each other. Compares their audience settings, looks for missing buyer exclusions, and checks whether cost and frequency rose together. Returns likely pairs with evidence and options to merge, exclude or keep. Use when asked "do my ad sets overlap", "should I merge these audiences", "are my Facebook ad sets competing". For worn-out ads, use meta-ads-creative-fatigue.'
 ---
 
 # Meta Ads audience overlap
