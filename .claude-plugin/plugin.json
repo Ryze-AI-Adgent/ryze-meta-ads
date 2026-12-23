@@ -1,7 +1,7 @@
 {
   "name": "ryze-meta-ads",
   "displayName": "Meta Ads by Ryze AI",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Meta Ads plugin for Claude by Ryze AI, for Facebook Ads and Instagram Ads. Run a Meta Ads audit, find wasted spend, spot creative fatigue (ad fatigue), explain a rising cost per result (CPA), check audience overlap and read A/B test results. The Ryze AI Meta Ads MCP reads your live campaigns, ad sets, ads, placements, reach and frequency, or you can upload Ads Manager exports. Ryze AI can pause ads and change budgets, only after you approve each change. Live data needs a Ryze AI account.",
   "author": {
     "name": "Ryze AI",
