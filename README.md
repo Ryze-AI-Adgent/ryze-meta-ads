@@ -1,6 +1,6 @@
 # Meta Ads by Ryze AI
 
-Find out what your Facebook and Instagram ads cost you and what to do next. Claude reads your Meta Ads account, or the files you give it, and tells you which ad sets waste money, which ads are worn out, why results dropped, which audiences may overlap and whether a test has a real winner. You get a short answer first, then the numbers behind it. Claude can also pause ads or change a daily budget, after you approve the exact change.
+Find out what your Facebook and Instagram ads cost you and what to do next. Your AI assistant reads your Meta Ads account, or the files you give it, and tells you which ad sets waste money, which ads are worn out, why results dropped, which audiences may overlap and whether a test has a real winner. You get a short answer first, then the numbers behind it. The assistant can also pause ads or change a daily budget, after you approve the exact change.
 
 Ryze AI is independent of Meta. Meta does not make, sponsor or endorse this plugin.
 
@@ -14,7 +14,7 @@ Ryze AI is independent of Meta. Meta does not make, sponsor or endorse this plug
 
 ## Skills
 
-| Skill | Ask Claude | What you get |
+| Skill | What to ask | What you get |
 |---|---|---|
 | `meta-ads-audit` | "Audit my Meta ads" | Problems ranked by the money they touch and up to three next steps |
 | `meta-ads-creative-fatigue` | "Which ads are fatigued?" | Each ad compared with its own first weeks: tired, watch or healthy |
@@ -27,15 +27,15 @@ Ryze AI is independent of Meta. Meta does not make, sponsor or endorse this plug
 - **For live data:** a Ryze AI account with an active plan or trial, and a Meta ad account connected in Ryze AI.
 - **For files:** CSV exports from Meta Ads Manager. Each skill names the columns it needs. No account or sign-in at Ryze AI is needed.
 
-Some things are not in the live data: learning status, quality rankings, attribution settings and Meta's own audience overlap figure. Claude asks you for a screenshot when one of them matters.
+Some things are not in the live data: learning status, quality rankings, attribution settings and Meta's own audience overlap figure. The assistant asks you for a screenshot when one of them matters.
 
 ## How it connects
 
-The plugin includes one remote server, `https://tools.get-ryze.ai/mcp`, run by Ryze AI. When you first use live data, Claude asks you to sign in to Ryze AI and choose a workspace. You never paste a password or API key into the chat. Claude then sends requests to the server, and the server reads from the accounts you connected in Ryze AI.
+The plugin includes one remote server, `https://tools.get-ryze.ai/mcp`, run by Ryze AI. When you first use live data, your AI assistant asks you to sign in to Ryze AI and choose a workspace. You never paste a password or API key into the chat. The assistant then sends requests to the server, and the server reads from the accounts you connected in Ryze AI.
 
 ## What the server can do
 
-All Ryze AI plugins share one server, so it has more tools than this plugin needs. Claude can see them once you sign in. They work only on platforms you connected.
+All Ryze AI plugins share one server, so it has more tools than this plugin needs. Your assistant can see them once you sign in. They work only on platforms you connected.
 
 - **Read:** campaigns, spend and results from Google Ads, Meta Ads, Microsoft Ads, TikTok Ads and LinkedIn Ads; ads in the public Meta Ad Library; Google Analytics 4 and Search Console reports; Google Drive files and sheets; Shopify products, content and order totals; WordPress posts and pages.
 - **Change ads:** turn campaigns, ad groups or ad sets, ads and keywords on or off, change budgets and keyword bids, add keywords, create and edit Google search ads, upload images to Google Ads, and apply or dismiss Google Ads recommendations.
@@ -50,9 +50,9 @@ It has no tools that control a web browser.
 
 ## Stay in control
 
-The skills tell Claude to read first, show you every change with its old and new value, and wait for your yes. That is an instruction, not a technical lock. You can also:
+The skills tell the assistant to read first, show you every change with its old and new value, and wait for your yes. That is an instruction, not a technical lock. You can also:
 
-- open the settings of this connector in Claude and block the tools you do not want, or have Claude ask before using them;
+- open the connector settings in your AI app and, where the app allows it, block the tools you do not want or require a confirmation before they run;
 - connect only the platforms you need;
 - work from files and not sign in at all.
 

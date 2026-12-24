@@ -1,13 +1,13 @@
 {
   "name": "ryze-meta-ads",
   "displayName": "Meta Ads by Ryze AI",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Meta Ads reporting and account review for Facebook Ads and Instagram Ads, from your own data. Reads campaigns, ad sets, ads, placements, reach and frequency, and shows wasted spend, creative fatigue (ad fatigue), changes in cost per result (CPA), possible audience overlap and A/B test results. Works with live Meta Ads data through the Ryze AI MCP connector or with Ads Manager exports. Pausing ads or changing budgets needs your approval.",
   "author": {
     "name": "Ryze AI",
     "url": "https://www.get-ryze.ai"
   },
-  "homepage": "https://www.get-ryze.ai/?utm_source=claude_directory&utm_medium=plugin&utm_campaign=ryze-meta-ads",
+  "homepage": "https://www.get-ryze.ai/?utm_source=plugin_directory&utm_medium=plugin&utm_campaign=ryze-meta-ads",
   "repository": "https://github.com/Ryze-AI-Adgent/ryze-meta-ads",
   "privacyPolicyUrl": "https://www.get-ryze.ai/privacy",
   "termsOfServiceUrl": "https://www.get-ryze.ai/terms-of-use",
